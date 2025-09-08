@@ -1,0 +1,71 @@
+@font-face {
+  font-family: Cartelle;
+  src: url(/Cartelle.ttf);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Cartelle;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.scroll-text {
+  animation: scroll-left 30s linear infinite;
+  display: inline-block;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.card-container .view {
+  position: absolute;
+  bottom: -30px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease-in-out;
+  opacity: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 5;
+}
+
+.card-container .card-img:hover .view {
+  bottom: 10px;
+  opacity: 1;
+}
+
+.card-container .card-img img {
+  transition: scale 0.4s ease-in-out;
+}
+
+.card-container .card-img:hover img {
+  scale: 1.2;
+}
+
+.product-cards img {
+  transition: transform 0.3s ease;
+}
+
+.product-cards:hover img {
+  transform: scale(1.05);
+}
+
